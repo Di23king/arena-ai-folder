@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0b1026" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1026'/%3E%3Cpath d='M6 22 L16 8 L26 22' stroke='%232de2e6' stroke-width='3.5' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='24' r='2.5' fill='%23ff5d8f'/%3E%3C/svg%3E" />
+    <title>МетроБег: Неоновый Город</title>
+    <!--
+      Официальный Yandex Games SDK (https://yandex.net/games/sdk/v2). Грузится асинхронно.
+      Если платформа недоступна (локальная разработка), игра
+      автоматически переходит на локальные сохранения (см. src/systems/YandexSDK.js).
+    -->
+    <script src="https://yandex.net/games/sdk/v2" async></script>
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas"></canvas>
+      <div id="ui-root"></div>
+      <div id="loading-screen">
+        <div class="loading-logo">МЕТРОБЕГ</div>
+        <div class="loading-sub">НЕОНОВЫЙ ГОРОД</div>
+        <div class="loading-bar"><div class="loading-bar-fill" id="loading-fill"></div></div>
+        <div class="loading-tip" id="loading-tip">Загрузка мира…</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

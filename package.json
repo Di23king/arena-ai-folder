@@ -1,0 +1,19 @@
+{
+  "name": "neon-runner-yandex",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "3D Endless Runner для Яндекс Игр — оригинальная игра на Three.js + Vite",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "vite": "^5.4.0"
+  },
+  "dependencies": {
+    "three": "^0.160.1"
+  }
+}
